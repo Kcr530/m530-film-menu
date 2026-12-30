@@ -1,0 +1,5 @@
+10 REM NET: vider les caches, RAM seulement
+20 FOREIGN a = Run_SpecifyFunc(1257712, 2, 0, 4150316, 2048, 0, 0, 0, 0)
+30 FOREIGN b = Run_SpecifyFunc(2325352, 1, 0, 0, 0, 0, 0, 0, 0)
+40 END
+RUN

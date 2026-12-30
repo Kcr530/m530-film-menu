@@ -1,0 +1,31 @@
+10 REM T28: menu partie 28, RAM seulement
+20 FOREIGN a = Run_SpecifyFunc(285370, 1, 0, 4151912, 0, 0, 0, 0, 0)
+30 IF a == 16253176 THEN 60
+40 LOG_PRINT VERIFY a
+50 END
+60 FOREIGN b = Run_SpecifyFunc(459620, 2, 0, 4151916, 0, 0, 0, 0, 0)
+70 FOREIGN c = Run_SpecifyFunc(459620, 2, 0, 4151920, 392, 0, 0, 0, 0)
+80 FOREIGN d = Run_SpecifyFunc(459620, 2, 0, 4151924, 0, 0, 0, 0, 0)
+90 FOREIGN e = Run_SpecifyFunc(459620, 2, 0, 4151928, 0, 0, 0, 0, 0)
+100 FOREIGN f = Run_SpecifyFunc(459620, 2, 0, 4151932, 0, 0, 0, 0, 0)
+110 FOREIGN g = Run_SpecifyFunc(459620, 2, 0, 4151936, 12, 0, 0, 0, 0)
+120 FOREIGN h = Run_SpecifyFunc(459620, 2, 0, 4151940, 0, 0, 0, 0, 0)
+130 FOREIGN i = Run_SpecifyFunc(459620, 2, 0, 4151944, 0, 0, 0, 0, 0)
+140 FOREIGN j = Run_SpecifyFunc(459620, 2, 0, 4151948, 4151100, 0, 0, 0, 0)
+150 FOREIGN k = Run_SpecifyFunc(459620, 2, 0, 4151952, 0, 0, 0, 0, 0)
+160 FOREIGN l = Run_SpecifyFunc(459620, 2, 0, 4151956, 16, 0, 0, 0, 0)
+170 FOREIGN m = Run_SpecifyFunc(459620, 2, 0, 4151960, 0, 0, 0, 0, 0)
+180 FOREIGN n = Run_SpecifyFunc(459620, 2, 0, 4151964, 4, 0, 0, 0, 0)
+190 FOREIGN o = Run_SpecifyFunc(459620, 2, 0, 4151968, 0, 0, 0, 0, 0)
+200 FOREIGN p = Run_SpecifyFunc(459620, 2, 0, 4151972, 0, 0, 0, 0, 0)
+210 FOREIGN q = Run_SpecifyFunc(459620, 2, 0, 4151976, 4151109, 0, 0, 0, 0)
+220 FOREIGN r = Run_SpecifyFunc(459620, 2, 0, 4151980, 0, 0, 0, 0, 0)
+230 FOREIGN s = Run_SpecifyFunc(459620, 2, 0, 4151984, 17, 0, 0, 0, 0)
+240 FOREIGN t = Run_SpecifyFunc(459620, 2, 0, 4151988, 0, 0, 0, 0, 0)
+250 FOREIGN u = Run_SpecifyFunc(459620, 2, 0, 4151992, 4, 0, 0, 0, 0)
+260 FOREIGN v = Run_SpecifyFunc(459620, 2, 0, 4151996, 0, 0, 0, 0, 0)
+270 FOREIGN w = Run_SpecifyFunc(459620, 2, 0, 4151912, 0, 0, 0, 0, 0)
+280 FOREIGN x = Run_SpecifyFunc(285370, 1, 0, 4151996, 0, 0, 0, 0, 0)
+290 LOG_PRINT VERIFY x
+300 END
+RUN

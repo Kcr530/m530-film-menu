@@ -1,0 +1,26 @@
+10 REM T14: menu partie 14, RAM seulement
+20 FOREIGN a = Run_SpecifyFunc(285370, 1, 0, 4151296, 0, 0, 0, 0, 0)
+30 IF a == 14287066 THEN 60
+40 LOG_PRINT VERIFY a
+50 END
+60 FOREIGN b = Run_SpecifyFunc(459620, 2, 0, 4151300, 1431193149, 0, 0, 0, 0)
+70 FOREIGN c = Run_SpecifyFunc(459620, 2, 0, 4151304, 1886020700, 0, 0, 0, 0)
+80 FOREIGN d = Run_SpecifyFunc(367720, 2, 0, 4151308, 31606, 0, 0, 0, 0)
+90 FOREIGN e = Run_SpecifyFunc(367720, 2, 0, 4151310, 35457, 0, 0, 0, 0)
+100 FOREIGN f = Run_SpecifyFunc(367720, 2, 0, 4151312, 39827, 0, 0, 0, 0)
+110 FOREIGN g = Run_SpecifyFunc(367720, 2, 0, 4151314, 43683, 0, 0, 0, 0)
+120 FOREIGN h = Run_SpecifyFunc(367720, 2, 0, 4151316, 47024, 0, 0, 0, 0)
+130 FOREIGN i = Run_SpecifyFunc(367720, 2, 0, 4151318, 50877, 0, 0, 0, 0)
+140 FOREIGN j = Run_SpecifyFunc(367720, 2, 0, 4151320, 54735, 0, 0, 0, 0)
+150 FOREIGN k = Run_SpecifyFunc(367720, 2, 0, 4151322, 57307, 0, 0, 0, 0)
+160 FOREIGN l = Run_SpecifyFunc(367720, 2, 0, 4151324, 58850, 0, 0, 0, 0)
+170 FOREIGN m = Run_SpecifyFunc(367720, 2, 0, 4151326, 61160, 0, 0, 0, 0)
+180 FOREIGN n = Run_SpecifyFunc(367720, 2, 0, 4151328, 63988, 0, 0, 0, 0)
+190 FOREIGN o = Run_SpecifyFunc(367720, 2, 0, 4151330, 65533, 0, 0, 0, 0)
+200 FOREIGN p = Run_SpecifyFunc(459620, 2, 0, 4151332, 16777215, 0, 0, 0, 0)
+210 FOREIGN q = Run_SpecifyFunc(459620, 2, 0, 4151336, 55054001, 0, 0, 0, 0)
+220 FOREIGN r = Run_SpecifyFunc(459620, 2, 0, 4151296, 892086051, 0, 0, 0, 0)
+230 FOREIGN s = Run_SpecifyFunc(285370, 1, 0, 4151336, 0, 0, 0, 0, 0)
+240 LOG_PRINT VERIFY s
+250 END
+RUN

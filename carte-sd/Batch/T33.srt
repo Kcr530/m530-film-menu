@@ -1,0 +1,12 @@
+10 REM T33: menu partie 33, RAM seulement
+20 FOREIGN a = Run_SpecifyFunc(285370, 1, 0, 4152352, 0, 0, 0, 0, 0)
+30 IF a == 16711935 THEN 60
+40 LOG_PRINT VERIFY a
+50 END
+60 FOREIGN b = Run_SpecifyFunc(459620, 2, 0, 4152356, 0, 0, 0, 0, 0)
+70 FOREIGN c = Run_SpecifyFunc(459620, 2, 0, 4152360, 0, 0, 0, 0, 0)
+80 FOREIGN d = Run_SpecifyFunc(459620, 2, 0, 4152352, 0, 0, 0, 0, 0)
+90 FOREIGN e = Run_SpecifyFunc(285370, 1, 0, 4152360, 0, 0, 0, 0, 0)
+100 LOG_PRINT VERIFY e
+110 END
+RUN

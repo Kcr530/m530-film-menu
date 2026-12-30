@@ -1,0 +1,20 @@
+10 REM T24: menu partie 24, RAM seulement
+20 FOREIGN a = Run_SpecifyFunc(285370, 1, 0, 4151736, 0, 0, 0, 0, 0)
+30 IF a == 15859954 THEN 60
+40 LOG_PRINT VERIFY a
+50 END
+60 FOREIGN b = Run_SpecifyFunc(459620, 2, 0, 4151740, 0, 0, 0, 0, 0)
+70 FOREIGN c = Run_SpecifyFunc(459620, 2, 0, 4151744, 0, 0, 0, 0, 0)
+80 FOREIGN d = Run_SpecifyFunc(459620, 2, 0, 4151748, 0, 0, 0, 0, 0)
+90 FOREIGN e = Run_SpecifyFunc(459620, 2, 0, 4151752, 0, 0, 0, 0, 0)
+100 FOREIGN f = Run_SpecifyFunc(459620, 2, 0, 4151756, 0, 0, 0, 0, 0)
+110 FOREIGN g = Run_SpecifyFunc(459620, 2, 0, 4151760, 0, 0, 0, 0, 0)
+120 FOREIGN h = Run_SpecifyFunc(459620, 2, 0, 4151764, 0, 0, 0, 0, 0)
+130 FOREIGN i = Run_SpecifyFunc(459620, 2, 0, 4151768, 0, 0, 0, 0, 0)
+140 FOREIGN j = Run_SpecifyFunc(459620, 2, 0, 4151772, 0, 0, 0, 0, 0)
+150 FOREIGN k = Run_SpecifyFunc(459620, 2, 0, 4151776, 0, 0, 0, 0, 0)
+160 FOREIGN l = Run_SpecifyFunc(459620, 2, 0, 4151736, 0, 0, 0, 0, 0)
+170 FOREIGN m = Run_SpecifyFunc(285370, 1, 0, 4151776, 0, 0, 0, 0, 0)
+180 LOG_PRINT VERIFY m
+190 END
+RUN

@@ -1,0 +1,11 @@
+10 REM FIN: tout est charge
+20 FOREIGN a = Run_SpecifyFunc(4150440, 2, 0, 4474828, 4, 0, 0, 0, 0)
+30 LOG_PRINT VERIFY a
+40 FOREIGN b = Run_SpecifyFunc(4150440, 2, 0, 4474860, 4, 0, 0, 0, 0)
+50 LOG_PRINT VERIFY b
+60 FOREIGN c = Run_SpecifyFunc(4150440, 2, 0, 4250788, 4, 0, 0, 0, 0)
+70 LOG_PRINT VERIFY c
+80 FOREIGN d = Run_SpecifyFunc(4150440, 2, 0, 4250816, 4, 0, 0, 0, 0)
+90 LOG_PRINT VERIFY d
+100 END
+RUN

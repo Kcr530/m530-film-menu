@@ -1,0 +1,13 @@
+Batch-11-films/
+__pycache__/
+*.pyc
+# jamais dans le dépôt : firmware Kodak, LUT Fujifilm, photos, journaux
+*.DMP
+*.dmp
+*.FW
+*.fw
+*.cube
+*.zip
+*.JPG
+*.LOG
+.venv/
