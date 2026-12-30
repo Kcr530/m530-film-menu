@@ -17,7 +17,7 @@ This project adds film looks to the **Color mode** setting of the Kodak EasyShar
 - A script can freeze the camera. If so, remove the battery and the card, delete `Batch` on a computer, and power on again.
 - Use at your own risk. No warranty.
 
-**Test status:** the 11-film version was tested on a single M530, at ISO 80. The 5-film version in this repository uses the same code. It is checked in an emulator, **not yet on a camera**. ISO 800 and above is untested.
+**Test status:** the 5-film and 11-film versions both work on one M530 running firmware 1.60, the only camera tested. The looks were compared with the simulations at ISO 80, using the 11-film version. ISO 800 and above is untested.
 
 To check the firmware version, create an empty `HiddenMenu` folder on the card, go to Menu > Setup > About, hold **Delete** and press **right**, then open `FIRMWARE VERSION`: `MAIN` must read **1.6000**. **Do not open `NAND TOOL`**: it contains commands that erase the firmware.
 

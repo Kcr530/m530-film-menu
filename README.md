@@ -18,7 +18,7 @@ Ce projet ajoute des rendus de film au réglage **Mode couleur** du Kodak EasySh
 - Un script peut figer l'appareil. Dans ce cas, retire la batterie et la carte, supprime `Batch` depuis un ordinateur, puis rallume.
 - Utilise ce projet à tes risques. Il est fourni sans garantie.
 
-**État des essais :** la version à 11 films a été essayée sur un seul M530, à ISO 80. La version à 5 films de ce dépôt utilise le même code. Elle est vérifiée dans un émulateur, **pas encore sur un appareil**. ISO 800 et plus n'a pas été essayé.
+**État des essais :** les versions à 5 et à 11 films fonctionnent sur un M530 en version 1.60, le seul appareil essayé. Les rendus ont été comparés aux simulations à ISO 80, avec la version à 11 films. ISO 800 et plus n'a pas été essayé.
 
 ### Vérifier la version du firmware
 
